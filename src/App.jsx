@@ -58,42 +58,42 @@ html,body{background:#020c1b;}
 
 // ─── SAMPLE DATA ─────────────────────────────────────────────────────────────
 const FACILITIES = [
-  { id:1, name:"Korle-Bu Teaching Hospital", region:"Greater Accra", type:"hospital", lat:5.55, lng:-0.23, specialties:["cardiology","emergencyMedicine","generalSurgery","pediatrics","internalMedicine"], coverage:92, doctors:312, capacity:2000, equipment:["1.5T MRI","64-slice CT","Cath Lab","ICU 48 beds","Blood Bank","Radiotherapy"], capability:["Level I Trauma","Joint Commission Accredited","Cardiac Surgery Program","Neonatal ICU"], desertScore:0.08 },
-  { id:2, name:"Komfo Anokye Teaching Hospital", region:"Ashanti", type:"hospital", lat:6.69, lng:-1.62, specialties:["generalSurgery","internalMedicine","gynecologyAndObstetrics","pediatrics"], coverage:85, doctors:248, capacity:1200, equipment:["CT Scanner","ICU 24 beds","Blood Bank","Dialysis Unit x6","Digital X-Ray"], capability:["Level II Trauma","Renal Dialysis Center","Burn Unit","Laparoscopic Surgery"], desertScore:0.15 },
-  { id:3, name:"Tamale Teaching Hospital", region:"Northern", type:"hospital", lat:9.40, lng:-0.85, specialties:["emergencyMedicine","internalMedicine","generalSurgery"], coverage:41, doctors:67, capacity:500, equipment:["Analog X-Ray","Basic Lab Analyzer","Ultrasound x2","Generator (unreliable)"], capability:["Emergency Care","Basic Surgery","No CT/MRI","ICU 8 beds (frequently overwhelmed)"], desertScore:0.61 },
-  { id:4, name:"Cape Coast Teaching Hospital", region:"Central", type:"hospital", lat:5.10, lng:-1.25, specialties:["generalSurgery","pediatrics","gynecologyAndObstetrics"], coverage:63, doctors:89, capacity:600, equipment:["Digital X-Ray","Ultrasound","OR x2","Basic Blood Bank"], capability:["General Surgery","Obstetric Emergencies","No ICU","Basic Emergency Care"], desertScore:0.38 },
-  { id:5, name:"Ho Teaching Hospital", region:"Volta", type:"hospital", lat:6.60, lng:0.47, specialties:["internalMedicine","pediatrics","generalSurgery"], coverage:55, doctors:71, capacity:400, equipment:["Ultrasound","Digital X-Ray","Basic ICU 6 beds"], capability:["General Inpatient","Pediatric Ward","Basic Emergency"], desertScore:0.46 },
-  { id:6, name:"Upper East Regional Hospital", region:"Upper East", type:"hospital", lat:10.79, lng:-0.85, specialties:["emergencyMedicine"], coverage:22, doctors:23, capacity:200, equipment:["Analog X-Ray","Basic Lab","No Ultrasound"], capability:["Basic Emergency","No Surgery Specialist","No ICU"], desertScore:0.82 },
-  { id:7, name:"Wa Regional Hospital", region:"Upper West", type:"hospital", lat:10.06, lng:-2.50, specialties:["generalSurgery"], coverage:19, doctors:18, capacity:150, equipment:["Analog X-Ray","Basic Surgical Tools","Generator (diesel-dependent)"], capability:["Basic Surgery","No CT/MRI/Ultrasound","No ICU","Critical understaffing"], desertScore:0.88 },
-  { id:8, name:"Savannah District Hospital", region:"Savannah", type:"hospital", lat:9.10, lng:-1.80, specialties:["emergencyMedicine"], coverage:15, doctors:12, capacity:120, equipment:["Basic Lab","Analog X-Ray (broken)"], capability:["Emergency Triage Only","No Surgery","No Imaging"], desertScore:0.94 },
-  { id:9, name:"Nalerigu Baptist Medical Centre", region:"North East", type:"hospital", lat:10.52, lng:-0.36, specialties:["emergencyMedicine","generalSurgery"], coverage:26, doctors:21, capacity:180, equipment:["X-Ray","Malaria RDT","Basic OR"], capability:["NGO-run facility","Basic Emergency","Limited Surgery"], desertScore:0.78 },
-  { id:10, name:"Sunyani Regional Hospital", region:"Bono", type:"hospital", lat:7.34, lng:-2.33, specialties:["internalMedicine","generalSurgery","pediatrics"], coverage:48, doctors:56, capacity:340, equipment:["Ultrasound","X-Ray","ICU 4 beds","OR x1"], capability:["Regional Referral","Basic ICU","General Surgery"], desertScore:0.53 },
+  { id: 1, name: "Korle-Bu Teaching Hospital", region: "Greater Accra", type: "hospital", lat: 5.55, lng: -0.23, specialties: ["cardiology", "emergencyMedicine", "generalSurgery", "pediatrics", "internalMedicine"], coverage: 92, doctors: 312, capacity: 2000, equipment: ["1.5T MRI", "64-slice CT", "Cath Lab", "ICU 48 beds", "Blood Bank", "Radiotherapy"], capability: ["Level I Trauma", "Joint Commission Accredited", "Cardiac Surgery Program", "Neonatal ICU"], desertScore: 0.08 },
+  { id: 2, name: "Komfo Anokye Teaching Hospital", region: "Ashanti", type: "hospital", lat: 6.69, lng: -1.62, specialties: ["generalSurgery", "internalMedicine", "gynecologyAndObstetrics", "pediatrics"], coverage: 85, doctors: 248, capacity: 1200, equipment: ["CT Scanner", "ICU 24 beds", "Blood Bank", "Dialysis Unit x6", "Digital X-Ray"], capability: ["Level II Trauma", "Renal Dialysis Center", "Burn Unit", "Laparoscopic Surgery"], desertScore: 0.15 },
+  { id: 3, name: "Tamale Teaching Hospital", region: "Northern", type: "hospital", lat: 9.40, lng: -0.85, specialties: ["emergencyMedicine", "internalMedicine", "generalSurgery"], coverage: 41, doctors: 67, capacity: 500, equipment: ["Analog X-Ray", "Basic Lab Analyzer", "Ultrasound x2", "Generator (unreliable)"], capability: ["Emergency Care", "Basic Surgery", "No CT/MRI", "ICU 8 beds (frequently overwhelmed)"], desertScore: 0.61 },
+  { id: 4, name: "Cape Coast Teaching Hospital", region: "Central", type: "hospital", lat: 5.10, lng: -1.25, specialties: ["generalSurgery", "pediatrics", "gynecologyAndObstetrics"], coverage: 63, doctors: 89, capacity: 600, equipment: ["Digital X-Ray", "Ultrasound", "OR x2", "Basic Blood Bank"], capability: ["General Surgery", "Obstetric Emergencies", "No ICU", "Basic Emergency Care"], desertScore: 0.38 },
+  { id: 5, name: "Ho Teaching Hospital", region: "Volta", type: "hospital", lat: 6.60, lng: 0.47, specialties: ["internalMedicine", "pediatrics", "generalSurgery"], coverage: 55, doctors: 71, capacity: 400, equipment: ["Ultrasound", "Digital X-Ray", "Basic ICU 6 beds"], capability: ["General Inpatient", "Pediatric Ward", "Basic Emergency"], desertScore: 0.46 },
+  { id: 6, name: "Upper East Regional Hospital", region: "Upper East", type: "hospital", lat: 10.79, lng: -0.85, specialties: ["emergencyMedicine"], coverage: 22, doctors: 23, capacity: 200, equipment: ["Analog X-Ray", "Basic Lab", "No Ultrasound"], capability: ["Basic Emergency", "No Surgery Specialist", "No ICU"], desertScore: 0.82 },
+  { id: 7, name: "Wa Regional Hospital", region: "Upper West", type: "hospital", lat: 10.06, lng: -2.50, specialties: ["generalSurgery"], coverage: 19, doctors: 18, capacity: 150, equipment: ["Analog X-Ray", "Basic Surgical Tools", "Generator (diesel-dependent)"], capability: ["Basic Surgery", "No CT/MRI/Ultrasound", "No ICU", "Critical understaffing"], desertScore: 0.88 },
+  { id: 8, name: "Savannah District Hospital", region: "Savannah", type: "hospital", lat: 9.10, lng: -1.80, specialties: ["emergencyMedicine"], coverage: 15, doctors: 12, capacity: 120, equipment: ["Basic Lab", "Analog X-Ray (broken)"], capability: ["Emergency Triage Only", "No Surgery", "No Imaging"], desertScore: 0.94 },
+  { id: 9, name: "Nalerigu Baptist Medical Centre", region: "North East", type: "hospital", lat: 10.52, lng: -0.36, specialties: ["emergencyMedicine", "generalSurgery"], coverage: 26, doctors: 21, capacity: 180, equipment: ["X-Ray", "Malaria RDT", "Basic OR"], capability: ["NGO-run facility", "Basic Emergency", "Limited Surgery"], desertScore: 0.78 },
+  { id: 10, name: "Sunyani Regional Hospital", region: "Bono", type: "hospital", lat: 7.34, lng: -2.33, specialties: ["internalMedicine", "generalSurgery", "pediatrics"], coverage: 48, doctors: 56, capacity: 340, equipment: ["Ultrasound", "X-Ray", "ICU 4 beds", "OR x1"], capability: ["Regional Referral", "Basic ICU", "General Surgery"], desertScore: 0.53 },
 ];
 
 const REGIONS = [
-  { r:"Greater Accra",  f:47, cov:92, doc:892, pop:5400000, ds:0.08, col:"#00e5a0", x:215, y:352 },
-  { r:"Ashanti",        f:38, cov:85, doc:634, pop:6200000, ds:0.15, col:"#06d6a0", x:138, y:260 },
-  { r:"Central",        f:18, cov:63, doc:210, pop:2600000, ds:0.38, col:"#ffd60a", x:122, y:335 },
-  { r:"Eastern",        f:22, cov:68, doc:287, pop:3000000, ds:0.32, col:"#ffd60a", x:197, y:275 },
-  { r:"Volta",          f:14, cov:55, doc:156, pop:2200000, ds:0.46, col:"#ffa502", x:255, y:290 },
-  { r:"Western",        f:16, cov:59, doc:198, pop:2500000, ds:0.42, col:"#ffa502", x:68,  y:318 },
-  { r:"Bono",           f:12, cov:48, doc:134, pop:1400000, ds:0.53, col:"#ff6b35", x:84,  y:200 },
-  { r:"Bono East",      f:10, cov:44, doc:112, pop:1200000, ds:0.57, col:"#ff6b35", x:162, y:192 },
-  { r:"Ahafo",          f:8,  cov:40, doc:89,  pop:960000,  ds:0.62, col:"#ff4757", x:78,  y:240 },
-  { r:"Western North",  f:8,  cov:38, doc:67,  pop:900000,  ds:0.64, col:"#ff4757", x:52,  y:258 },
-  { r:"Oti",            f:7,  cov:35, doc:56,  pop:800000,  ds:0.68, col:"#ff4757", x:248, y:208 },
-  { r:"Northern",       f:11, cov:41, doc:134, pop:2800000, ds:0.60, col:"#ff4757", x:152, y:152 },
-  { r:"Savannah",       f:5,  cov:15, doc:32,  pop:1100000, ds:0.94, col:"#c0392b", x:78,  y:140 },
-  { r:"North East",     f:6,  cov:26, doc:45,  pop:700000,  ds:0.78, col:"#c0392b", x:232, y:112 },
-  { r:"Upper West",     f:6,  cov:19, doc:28,  pop:900000,  ds:0.88, col:"#c0392b", x:55,  y:62  },
-  { r:"Upper East",     f:7,  cov:22, doc:38,  pop:1300000, ds:0.82, col:"#c0392b", x:202, y:52  },
+  { r: "Greater Accra", f: 47, cov: 92, doc: 892, pop: 5400000, ds: 0.08, col: "#00e5a0", x: 215, y: 352 },
+  { r: "Ashanti", f: 38, cov: 85, doc: 634, pop: 6200000, ds: 0.15, col: "#06d6a0", x: 138, y: 260 },
+  { r: "Central", f: 18, cov: 63, doc: 210, pop: 2600000, ds: 0.38, col: "#ffd60a", x: 122, y: 335 },
+  { r: "Eastern", f: 22, cov: 68, doc: 287, pop: 3000000, ds: 0.32, col: "#ffd60a", x: 197, y: 275 },
+  { r: "Volta", f: 14, cov: 55, doc: 156, pop: 2200000, ds: 0.46, col: "#ffa502", x: 255, y: 290 },
+  { r: "Western", f: 16, cov: 59, doc: 198, pop: 2500000, ds: 0.42, col: "#ffa502", x: 68, y: 318 },
+  { r: "Bono", f: 12, cov: 48, doc: 134, pop: 1400000, ds: 0.53, col: "#ff6b35", x: 84, y: 200 },
+  { r: "Bono East", f: 10, cov: 44, doc: 112, pop: 1200000, ds: 0.57, col: "#ff6b35", x: 162, y: 192 },
+  { r: "Ahafo", f: 8, cov: 40, doc: 89, pop: 960000, ds: 0.62, col: "#ff4757", x: 78, y: 240 },
+  { r: "Western North", f: 8, cov: 38, doc: 67, pop: 900000, ds: 0.64, col: "#ff4757", x: 52, y: 258 },
+  { r: "Oti", f: 7, cov: 35, doc: 56, pop: 800000, ds: 0.68, col: "#ff4757", x: 248, y: 208 },
+  { r: "Northern", f: 11, cov: 41, doc: 134, pop: 2800000, ds: 0.60, col: "#ff4757", x: 152, y: 152 },
+  { r: "Savannah", f: 5, cov: 15, doc: 32, pop: 1100000, ds: 0.94, col: "#c0392b", x: 78, y: 140 },
+  { r: "North East", f: 6, cov: 26, doc: 45, pop: 700000, ds: 0.78, col: "#c0392b", x: 232, y: 112 },
+  { r: "Upper West", f: 6, cov: 19, doc: 28, pop: 900000, ds: 0.88, col: "#c0392b", x: 55, y: 62 },
+  { r: "Upper East", f: 7, cov: 22, doc: 38, pop: 1300000, ds: 0.82, col: "#c0392b", x: 202, y: 52 },
 ];
 
 const TREND = [
-  {m:"Jan",cov:38,desert:9.2},{m:"Feb",cov:41,desert:8.9},{m:"Mar",cov:39,desert:9.1},
-  {m:"Apr",cov:44,desert:8.7},{m:"May",cov:47,desert:8.4},{m:"Jun",cov:46,desert:8.5},
-  {m:"Jul",cov:51,desert:8.0},{m:"Aug",cov:53,desert:7.7},{m:"Sep",cov:55,desert:7.5},
-  {m:"Oct",cov:58,desert:7.2},{m:"Nov",cov:57,desert:7.3},{m:"Dec",cov:61,desert:6.8},
+  { m: "Jan", cov: 38, desert: 9.2 }, { m: "Feb", cov: 41, desert: 8.9 }, { m: "Mar", cov: 39, desert: 9.1 },
+  { m: "Apr", cov: 44, desert: 8.7 }, { m: "May", cov: 47, desert: 8.4 }, { m: "Jun", cov: 46, desert: 8.5 },
+  { m: "Jul", cov: 51, desert: 8.0 }, { m: "Aug", cov: 53, desert: 7.7 }, { m: "Sep", cov: 55, desert: 7.5 },
+  { m: "Oct", cov: 58, desert: 7.2 }, { m: "Nov", cov: 57, desert: 7.3 }, { m: "Dec", cov: 61, desert: 6.8 },
 ];
 
 const SAMPLE_TEXT = `Tamale Teaching Hospital is the principal referral hospital for the Northern Region of Ghana, established in 1974. The facility currently has approximately 67 medical doctors on staff (severely understaffed—WHO recommends 1 doctor per 1000 patients but this facility serves nearly 2.8 million people). Total inpatient capacity is around 500 beds. 
@@ -247,7 +247,7 @@ function IDPAgent() {
       await new Promise(r => setTimeout(r, 500));
       setPhase("Running capability inference…");
 
-      addStep({ id: 3, label: "Capability inference pass", status: "running", time: "...", note: "Calling Claude claude-sonnet-4-20250514 for structured extraction" });
+      addStep({ id: 3, label: "Capability inference pass", status: "running", time: "...", note: "Calling Claude 3.5 Sonnet for structured extraction" });
       setSteps([...newSteps]);
 
       const systemPrompt = `You are a medical facility data extraction agent. Given unstructured hospital text, extract ALL information into a strict JSON schema. 
@@ -278,21 +278,68 @@ Return ONLY valid JSON with these exact keys:
 }
 Rules: specialties must be from: internalMedicine, familyMedicine, pediatrics, cardiology, generalSurgery, emergencyMedicine, gynecologyAndObstetrics, orthopedicSurgery, dentistry, ophthalmology. Return ONLY JSON, no markdown, no explanation.`;
 
-      const res = await fetch("https://api.anthropic.com/v1/messages", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model: "claude-sonnet-4-20250514",
-          max_tokens: 1500,
-          system: systemPrompt,
-          messages: [{ role: "user", content: `Extract structured medical facility data from this text:\n\n${text}` }]
-        })
-      });
+      // Prefer server-side proxy endpoints to keep the API key secret in production.
+      // Supported proxies:
+      // - Vercel: /api/anthropic
+      // - Netlify: /.netlify/functions/anthropic
+      const proxiedUrl = (typeof window !== 'undefined' && window.location.hostname && (window.location.hostname.includes('localhost') || window.location.hostname !== ''))
+        ? ("/api/anthropic")
+        : "/api/anthropic"; // default to /api/anthropic; Netlify fn path handled below when used in deploy
+
+      const useProxy = true; // always try proxy first
+
+      let res;
+      if (useProxy) {
+        // Call serverless proxy which holds the secret key in server env
+        res = await fetch(proxiedUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ model: "claude-3-5-sonnet-20241022", max_tokens: 1500, system: systemPrompt, messages: [{ role: "user", content: `Extract structured medical facility data from this text:\n\n${text}` }] })
+        });
+
+        // If the proxy returned 404 (no serverless function), fallback to Netlify path
+        if (res.status === 404) {
+          res = await fetch("/.netlify/functions/anthropic", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ model: "claude-3-5-sonnet-20241022", max_tokens: 1500, system: systemPrompt, messages: [{ role: "user", content: `Extract structured medical facility data from this text:\n\n${text}` }] })
+          });
+        }
+
+        // If proxy returns 500 with missing-key message, surface it
+        if (res.status === 500) {
+          const errBody = await res.json().catch(() => ({}));
+          throw new Error(errBody.error || 'Server proxy error');
+        }
+      }
+
+      // If proxy failed or not available, fall back to client-side key
+      if (!res || !res.ok) {
+        const ANTHROPIC_KEY = import.meta.env.VITE_ANTHROPIC_API_KEY || import.meta.env.VITE_ANTHROPIC_KEY || "";
+        if (!ANTHROPIC_KEY) throw new Error('Missing Anthropic API key. For production deploy a server proxy and set ANTHROPIC_API_KEY; for local dev set VITE_ANTHROPIC_API_KEY.');
+
+        res = await fetch("https://api.anthropic.com/v1/messages", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-api-key": ANTHROPIC_KEY,
+            "anthropic-version": "2023-06-01",
+            "anthropic-dangerous-direct-browser-access": "true"
+          },
+
+          body: JSON.stringify({ model: "claude-3-5-sonnet-20241022", max_tokens: 1500, system: systemPrompt, messages: [{ role: "user", content: `Extract structured medical facility data from this text:\n\n${text}` }] })
+        });
+      }
 
       const data = await res.json();
+      if (data.error) {
+        throw new Error(data.error.message || data.error);
+      }
+
       const raw = data.content?.find(b => b.type === "text")?.text || "{}";
       const clean = raw.replace(/```json|```/g, "").trim();
       const parsed = JSON.parse(clean);
+
 
       newSteps[2] = { ...newSteps[2], status: "done", time: "1.84s", note: `Extracted ${Object.keys(parsed).length} fields with ${Math.round((parsed.confidenceScore || 0.87) * 100)}% confidence` };
       addStep({ id: 4, label: "Anomaly detection & gap analysis", status: "done", time: "0.22s", note: `Detected ${(parsed.anomalies || []).length} anomalies. Desert risk: ${parsed.desertRisk || "high"}` });
@@ -461,7 +508,7 @@ function MedicalMap() {
             <span style={{ color: C.text, fontFamily: "'Syne',sans-serif", fontWeight: 700, fontSize: 15 }}>Ghana — Medical Coverage Map</span>
           </div>
           <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
-            {[["#00e5a0","Well Served"],["#ffd60a","Moderate"],["#ffa502","Concerning"],["#ff4757","Critical"],["#c0392b","Desert"]].map(([col, lab]) => (
+            {[["#00e5a0", "Well Served"], ["#ffd60a", "Moderate"], ["#ffa502", "Concerning"], ["#ff4757", "Critical"], ["#c0392b", "Desert"]].map(([col, lab]) => (
               <div key={lab} style={{ display: "flex", alignItems: "center", gap: 5, fontSize: 11, color: C.textDim, fontFamily: "'JetBrains Mono',monospace" }}>
                 <div style={{ width: 10, height: 10, borderRadius: 2, background: col }} />{lab}
               </div>
@@ -470,8 +517,8 @@ function MedicalMap() {
         </div>
         <svg viewBox="0 0 310 420" style={{ width: "100%", maxHeight: 460 }}>
           <defs>
-            <filter id="glow-f"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <radialGradient id="bg-g" cx="50%" cy="50%"><stop offset="0%" stopColor="#0a1628"/><stop offset="100%" stopColor="#020c1b"/></radialGradient>
+            <filter id="glow-f"><feGaussianBlur stdDeviation="3" result="blur" /><feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+            <radialGradient id="bg-g" cx="50%" cy="50%"><stop offset="0%" stopColor="#0a1628" /><stop offset="100%" stopColor="#020c1b" /></radialGradient>
           </defs>
           {/* Ghana outline */}
           <path d="M 42,360 C 30,345 18,315 16,275 L 14,205 C 12,165 18,125 24,82 C 32,50 60,24 90,20 L 168,18 C 198,17 228,26 248,54 C 260,78 264,108 257,138 C 250,162 260,188 270,212 C 278,232 273,258 265,282 C 258,302 260,322 252,340 C 242,356 218,367 185,370 C 155,373 122,370 92,364 C 74,360 56,362 42,360 Z"
@@ -520,7 +567,7 @@ function MedicalMap() {
               <div style={{ color: C.text, fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 17 }}>{info.r}</div>
               <Badge label={dsLabel(info.ds)} color={info.col} />
             </div>
-            {[["Facilities", info.f],["Doctors", info.doc.toLocaleString()],["Population", (info.pop/1e6).toFixed(1)+"M"],["Coverage", info.cov+"%"],["Desert Score", Math.round(info.ds*100)+"%"]].map(([k, v]) => (
+            {[["Facilities", info.f], ["Doctors", info.doc.toLocaleString()], ["Population", (info.pop / 1e6).toFixed(1) + "M"], ["Coverage", info.cov + "%"], ["Desert Score", Math.round(info.ds * 100) + "%"]].map(([k, v]) => (
               <div key={k} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "8px 0", borderBottom: `1px solid ${C.border}` }}>
                 <span style={{ color: C.textDim, fontSize: 12, fontFamily: "'JetBrains Mono',monospace" }}>{k}</span>
                 <span style={{ color: C.text, fontSize: 13, fontFamily: "'JetBrains Mono',monospace", fontWeight: 600 }}>{v}</span>
@@ -582,35 +629,67 @@ function PlanningSystem() {
     const facilityContext = JSON.stringify(REGIONS.slice(0, 8).map(r => ({ region: r.r, facilities: r.f, doctors: r.doc, population: r.pop, coverage: r.cov, desertScore: r.ds })));
 
     try {
-      const res = await fetch("https://api.anthropic.com/v1/messages", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model: "claude-sonnet-4-20250514",
-          max_tokens: 1000,
-          system: `You are MedBridge AI, a healthcare resource planning assistant for the Virtue Foundation operating in Ghana. You analyze medical facility data and provide evidence-based recommendations for resource allocation, gap-filling, and emergency response.
+      // Planning system: try server proxy first, then fall back to client key.
+      const planProxyUrl = "/api/anthropic";
+      let planRes;
+      try {
+        const planningSystemText = "You are MedBridge AI, a healthcare resource planning assistant for the Virtue Foundation operating in Ghana. You analyze medical facility data and provide evidence-based recommendations for resource allocation, gap-filling, and emergency response.\n\n" +
+          "Available regional data (Ghana): " + facilityContext + "\n\n" +
+          "Key context:\n- Total facilities: 245 across 16 regions\n- Critical medical deserts: Upper West (19% coverage), Savannah (15%), Upper East (22%), North East (26%)\n- WHO doctor:patient ratio target is 1:1000; most northern regions exceed 1:50,000\n- Main challenges: equipment gaps (no CT/MRI in northern regions), staffing shortages, power infrastructure\n\n" +
+          "Format your response with:\n1. Brief analysis (2-3 sentences)\n2. Specific actionable recommendations (numbered)\n3. Priority score for each action (HIGH/MEDIUM/LOW)\n4. Estimated impact (patients reached)\n\nBe specific, data-driven, and actionable. Reference specific regions and numbers.";
 
-Available regional data (Ghana): ${facilityContext}
+        planRes = await fetch(planProxyUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ model: "claude-3-5-sonnet-20241022", max_tokens: 1000, system: planningSystemText, messages: [...messages, { role: "user", content: userMsg }].map(m => ({ role: m.role, content: m.content })) })
+        });
 
-Key context:
-- Total facilities: 245 across 16 regions
-- Critical medical deserts: Upper West (19% coverage), Savannah (15%), Upper East (22%), North East (26%)
-- WHO doctor:patient ratio target is 1:1000; most northern regions exceed 1:50,000
-- Main challenges: equipment gaps (no CT/MRI in northern regions), staffing shortages, power infrastructure
+        if (planRes.status === 404) {
+          planRes = await fetch("/.netlify/functions/anthropic", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ model: "claude-3-5-sonnet-20241022", max_tokens: 1000, system: planningSystemText, messages: [...messages, { role: "user", content: userMsg }].map(m => ({ role: m.role, content: m.content })) })
+          });
+        }
 
-Format your response with:
-1. Brief analysis (2-3 sentences)
-2. Specific actionable recommendations (numbered)
-3. Priority score for each action (HIGH/MEDIUM/LOW)
-4. Estimated impact (patients reached)
+        if (!planRes.ok) {
+          // fallback to client key
+          const rawKey = import.meta.env.VITE_ANTHROPIC_API_KEY || import.meta.env.VITE_ANTHROPIC_KEY || "";
+          const ANTHROPIC_KEY = rawKey.trim();
+          if (!ANTHROPIC_KEY) {
+            setMessages(m => [...m, { role: "assistant", content: "Error: missing Anthropic API key. Set VITE_ANTHROPIC_API_KEY locally or deploy a server proxy with ANTHROPIC_API_KEY." }]);
+            setLoading(false);
+            return;
+          }
 
-Be specific, data-driven, and actionable. Reference specific regions and numbers.`,
-          messages: [...messages, { role: "user", content: userMsg }].map(m => ({ role: m.role, content: m.content }))
-        })
-      });
-      const data = await res.json();
-      const text = data.content?.find(b => b.type === "text")?.text || "Unable to generate response.";
-      setMessages(m => [...m, { role: "assistant", content: text }]);
+          planRes = await fetch("https://api.anthropic.com/v1/messages", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-api-key": ANTHROPIC_KEY,
+              "anthropic-version": "2023-06-01",
+              "anthropic-dangerous-direct-browser-access": "true"
+            },
+
+            body: JSON.stringify({ model: "claude-3-5-sonnet-20241022", max_tokens: 1000, system: planningSystemText, messages: [...messages, { role: "user", content: userMsg }].map(m => ({ role: m.role, content: m.content })) })
+          });
+        }
+      } catch (err) {
+        setMessages(m => [...m, { role: "assistant", content: "Error connecting to planning engine: " + String(err) }]);
+        setLoading(false);
+        return;
+      }
+
+      const planData = await planRes.json().catch(() => ({ error: { message: 'Unable to parse response.' } }));
+      if (planData.error) {
+        setMessages(m => [...m, { role: "assistant", content: "API Error: " + (planData.error.message || JSON.stringify(planData.error)) }]);
+        setLoading(false);
+        return;
+      }
+
+      const planText = planData.content?.find(b => b.type === "text")?.text || "Unable to generate response.";
+      setMessages(m => [...m, { role: "assistant", content: planText }]);
+
     } catch (e) {
       setMessages(m => [...m, { role: "assistant", content: "Error connecting to planning engine: " + e.message }]);
     } finally {
@@ -678,7 +757,7 @@ Be specific, data-driven, and actionable. Reference specific regions and numbers
         </div>
         <div className="f3" style={{ background: C.card, border: `1px solid ${C.border}`, borderRadius: 12, padding: "18px 20px" }}>
           <div style={{ color: C.text, fontFamily: "'Syne',sans-serif", fontWeight: 700, fontSize: 13, marginBottom: 12 }}>Context Loaded</div>
-          {[["Regions", "16 Ghana regions"],["Facilities", "245 total"],["Doctors", "3,012 active"],["Desert Zones", "7 critical"]].map(([k, v]) => (
+          {[["Regions", "16 Ghana regions"], ["Facilities", "245 total"], ["Doctors", "3,012 active"], ["Desert Zones", "7 critical"]].map(([k, v]) => (
             <div key={k} style={{ display: "flex", justifyContent: "space-between", padding: "7px 0", borderBottom: `1px solid ${C.border}` }}>
               <span style={{ color: C.textMuted, fontSize: 11, fontFamily: "'JetBrains Mono',monospace" }}>{k}</span>
               <span style={{ color: C.accent, fontSize: 11, fontFamily: "'JetBrains Mono',monospace", fontWeight: 600 }}>{v}</span>
@@ -819,7 +898,7 @@ export default function App() {
 
       {/* Footer */}
       <div style={{ borderTop: `1px solid ${C.border}`, padding: "16px 28px", display: "flex", justifyContent: "center", gap: 40, alignItems: "center" }}>
-        {[["IDP Innovation", "Unstructured→Structured"],["Anomaly Detection", "7 gap categories"],["Map Visualization", "16 Ghana regions"],["Citation Tracing", "Step-level provenance"]].map(([label, sub]) => (
+        {[["IDP Innovation", "Unstructured→Structured"], ["Anomaly Detection", "7 gap categories"], ["Map Visualization", "16 Ghana regions"], ["Citation Tracing", "Step-level provenance"]].map(([label, sub]) => (
           <div key={label} style={{ textAlign: "center" }}>
             <div style={{ color: C.accent, fontSize: 11, fontFamily: "'Syne',sans-serif", fontWeight: 700 }}>{label}</div>
             <div style={{ color: C.textMuted, fontSize: 10, fontFamily: "'JetBrains Mono',monospace" }}>{sub}</div>
